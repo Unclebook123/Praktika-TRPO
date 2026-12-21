@@ -1,1 +1,4 @@
+UI
 https://www.figma.com/design/at3ku3auAKLhe8eCQCCrHs/%D0%9E%D0%B1%D1%83%D1%87%D0%B0%D0%BB%D0%BA%D0%BE-UI?m=auto&t=KB4P4Tojr4qjAOSb-6
+UX
+https://www.figma.com/design/5uOx1Q35pjQiW99GE5N0GV/%D0%9E%D0%B1%D1%83%D1%87%D0%B0%D0%BB%D0%BA%D0%BE-UX?m=auto&t=smiRXnuGbswNRWtG-6
